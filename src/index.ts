@@ -22,11 +22,15 @@ program
     }
 
     const endpointName = apiName && apiName.trim().length > 0 ? apiName.trim() : 'hello';
+    const pm = (['npm', 'yarn', 'pnpm'] as const).includes(options.packageManager as any)
+      ? (options.packageManager as 'npm' | 'yarn' | 'pnpm')
+      : 'npm';
+
     await createProject({
       targetDirectory: resolvedDir,
       templateDirectory: templateDir,
       endpointName,
-      packageManager: options.packageManager
+      packageManager: pm
     });
   });
 

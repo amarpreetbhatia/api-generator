@@ -24,8 +24,16 @@
     "winston",
     "microservice"
   ],
-  "author": "",
+  "author": "Amarpreet Bhatia <>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amarpreetbhatia/api-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amarpreetbhatia/api-generator/issues"
+  },
+  "homepage": "https://github.com/amarpreetbhatia/api-generator#readme",
   "dependencies": {
     "chalk": "^5.3.0",
     "commander": "^12.1.0",
@@ -38,6 +46,9 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
 
