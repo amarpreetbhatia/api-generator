@@ -1,5 +1,5 @@
 {
-  "name": "api-generator",
+  "name": "@amarpreetbhatia/api-generator",
   "version": "0.1.0",
   "description": "CLI to scaffold a lightweight Node.js + TypeScript + Express microservice with Winston logging and config.",
   "bin": {
